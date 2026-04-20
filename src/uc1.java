@@ -4,7 +4,7 @@
  * grid format. This use case introduces 2D arrays, nested loops,
  * and formatted console output.
  */
-public class TicTacToe {
+public class uc1 {
 
     static char[][] board = new char[3][3];
 
